@@ -1,0 +1,24 @@
+# Go
+/vendor/
+/bin/
+*.exe
+*.out
+*.test
+
+# Rust
+/target/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Generated Dexo project state
+.dexo/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
