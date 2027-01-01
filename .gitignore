@@ -1,24 +1,27 @@
-# Go
-/vendor/
+# Go binaries
 /bin/
+/build/
 *.exe
 *.out
 *.test
-
-# Rust
-/target/
 
 # Environment and secrets
 .env
 .env.*
 !.env.example
+*.pem
+*.key
 
-# Generated Dexo project state
+# Dexo local configuration
 .dexo/
 
 # IDE
 .vscode/
 .idea/
 
-# OS
+# OS files
 .DS_Store
+Thumbs.db
+
+# Logs
+*.log
