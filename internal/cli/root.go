@@ -32,4 +32,5 @@ func Execute() error {
 func init() {
 	rootCmd.AddCommand(aboutCmd)
 	rootCmd.AddCommand(versionCmd)
+	rootCmd.AddCommand(initCmd)
 }
